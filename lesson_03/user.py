@@ -3,7 +3,7 @@ class User:
         self.first_name = first_name
         self.last_name = last_name
 
-    def say_frist_name(self):
+    def say_first_name(self):
         print(self.first_name)
 
     def say_last_name(self):
